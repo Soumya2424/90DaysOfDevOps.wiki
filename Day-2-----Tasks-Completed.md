@@ -1,7 +1,7 @@
 Welcome to the 90DaysOfDevOps_ day2 completed task
 
 
-Day 2 Task: Basics Linux command
+# Day 2 Task: Basics Linux command
 Task: What is the Linux command to
 1.	Check your present working directory.
 2.	List all the files or directories including hidden files.
