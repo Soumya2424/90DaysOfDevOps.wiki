@@ -1,7 +1,15 @@
-Welcome to the 90DaysOfDevOps_ day2 completed task
 
 
-# Day 2 Task: Basics Linux command
+![Linux-wallpapers-27](https://user-images.githubusercontent.com/110786889/211168884-5e5296b7-b75e-4a69-b6cf-4320b04458d1.jpg)
+
+
+
+
+
+# Welcome to the 90DaysOfDevOps_ day2 completed task
+
+
+## # Day 2 Task: Basics Linux command
 Task: What is the Linux command to
 1.	Check your present working directory.
 2.	List all the files or directories including hidden files.
