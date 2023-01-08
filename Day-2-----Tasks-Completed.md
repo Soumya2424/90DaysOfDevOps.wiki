@@ -1,9 +1,6 @@
 
 
-![Linux-wallpapers-27](https://user-images.githubusercontent.com/110786889/211168884-5e5296b7-b75e-4a69-b6cf-4320b04458d1.jpg)
-
-
-
+![image](https://user-images.githubusercontent.com/110786889/211198374-c6e2abca-1696-4ec6-b2b6-bc6385deb25d.png)
 
 
 # Welcome to the 90DaysOfDevOps_ day2 completed task
