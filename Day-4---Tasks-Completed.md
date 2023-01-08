@@ -1,3 +1,7 @@
+
+![Screenshot 2023-01-08 190924](https://user-images.githubusercontent.com/110786889/211199236-84d7dd70-d893-4fe3-81a0-7868e58fb50e.png)
+
+
 # Day 4 Task: Basic Linux Shell Scripting for DevOps Engineers.
 
 **What is Kernel**
