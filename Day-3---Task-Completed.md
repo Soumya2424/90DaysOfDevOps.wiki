@@ -1,3 +1,7 @@
+
+![terminals-simple-background-linux-raspberry-pi-wallpaper-preview](https://user-images.githubusercontent.com/110786889/211198638-5b446b11-ed1c-4c9b-ab98-8484a652d577.jpg)
+
+
 # Day 3 Task: Basic Linux Commands
 
 Task: What is the linux command to
