@@ -1,10 +1,6 @@
 
-
-![image](https://user-images.githubusercontent.com/110786889/211198374-c6e2abca-1696-4ec6-b2b6-bc6385deb25d.png)
-
-
 # Welcome to the 90DaysOfDevOps_ day2 completed task
-
+![rUATjIG](https://user-images.githubusercontent.com/110786889/211199368-65cec0cc-775a-45e6-a226-e72b4137b521.png)
 
 ## # Day 2 Task: Basics Linux command
 Task: What is the Linux command to
