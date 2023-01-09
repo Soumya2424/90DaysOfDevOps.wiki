@@ -65,7 +65,7 @@ Watch This video as a Reference to Task 2 and 3 https://youtu.be/aolKiws4Joc
 To configure the jobs in linux we use utility called crontab
 to execute the job we need to start a service named crond -
 
-here is the link for reference to setup a cron job - https://www.cherryservers.com/blog/how-to-use-cron-to-automate-linux-jobs-on-ubuntu-20-04#:~:text=Cron%20is%20a%20Linux%20job,on%20a%20pre%2Dset%20schedule.
+here is the link for reference to understand and setup a cron job - [Link](https://www.cherryservers.com/blog/how-to-use-cron-to-automate-linux-jobs-on-ubuntu-20-04#:~:text=Cron%20is%20a%20Linux%20job,on%20a%20pre%2Dset%20schedule.)
 
 I will be creating a cronjob to run above script automatically on first date of every month at 1 am, so that backup can be taken every month.
  
