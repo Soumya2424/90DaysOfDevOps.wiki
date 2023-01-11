@@ -4,17 +4,17 @@
 
 
 
-* Day 1 Task: Introduction
+* Day 1 Task: Introduction  [Task-1](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-1---Tasks-Completed)
 
-* Day 2 Task: Basics Linux command
+* Day 2 Task: Basics Linux command  - [Task -2](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-2-----Tasks-Completed)
 
-* Day 3 Task: Basic Linux Commands
+* Day 3 Task: Basic Linux Commands - [Task - 3](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-3---Task-Completed)
 
-* Day 4 Task: Basic Linux Shell Scripting for DevOps Engineers.
+* Day 4 Task: Basic Linux Shell Scripting for DevOps Engineers. - [Task - 4](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-4---Tasks-Completed)
 
-* Day 5 Task: Advanced Linux Shell Scripting for DevOps Engineers with User management
+* Day 5 Task: Advanced Linux Shell Scripting for DevOps Engineers with User management - [Task - 5](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-5---Tasks-Completed)
 
-* Day 6 Task: File Permissions and Access Control Lists
+* Day 6 Task: File Permissions and Access Control Lists [Task - 6](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-6---Tasks-Completed)
 
 
 
