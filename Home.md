@@ -1,6 +1,6 @@
 # Welcome to the 90DaysOfDevOps wiki!
 
-# The summary of completed tasks on my GitHub wiki page for day1-6 is as follows:
+## INDEX
 
 
 
