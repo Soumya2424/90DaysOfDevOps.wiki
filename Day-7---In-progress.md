@@ -18,8 +18,8 @@ For example, RPM has Yum and DNF package managers. For DEB, you have apt-get, ap
 ## Tasks
 * You have to install docker and jenkins in your system from your terminal using package managers
 
-I have followed this link for docker installation on centos, its official documentation from docker.
-
+I have followed this link for docker installation on centos, its official documentation from docker. [Docker Installation in Centos](https://docs.docker.com/engine/install/centos/)
+I have followed this link for docker installation on ubuntu, its official documentation from docker - [Docker Installation on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
 here are some screeshots (centos) -
 ![image](https://user-images.githubusercontent.com/110786889/212135784-e6d54457-54b1-40e3-9db6-544f3616907f.png)
 ![image](https://user-images.githubusercontent.com/110786889/212140022-f95bc837-e742-464a-92cf-31edd63f64cd.png)
