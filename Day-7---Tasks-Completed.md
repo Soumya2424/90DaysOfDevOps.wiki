@@ -17,9 +17,11 @@ For example, RPM has Yum and DNF package managers. For DEB, you have apt-get, ap
 
 ## Tasks
 * You have to install docker and jenkins in your system from your terminal using package managers
+### Docker Installation
 
 I have followed this link for docker installation on centos, its official documentation from docker. [Docker Installation in Centos](https://docs.docker.com/engine/install/centos/)
 I have followed this link for docker installation on ubuntu, its official documentation from docker - [Docker Installation on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
+
 here are some screeshots (centos) -
 ![image](https://user-images.githubusercontent.com/110786889/212135784-e6d54457-54b1-40e3-9db6-544f3616907f.png)
 ![image](https://user-images.githubusercontent.com/110786889/212140022-f95bc837-e742-464a-92cf-31edd63f64cd.png)
@@ -32,6 +34,14 @@ here are some screeshots (ubuntu) -
 
 For an Linux Operating more then one package managers can be present to install the required packages.
 For examples below I have mentioned package managers for Ubuntu and Centos. 
+
+### Jenkins Installation
+
+For Jenkins installation on centos I have followed this official documentations from Jenkins - [Jenkins Installations on Centos](https://www.jenkins.io/doc/book/installing/linux/#red-hat-centos)
+
+While installation I received this error - No Presto metadata available for base Error downloading packages which got resolved after running this command - sudo yum clean all
+Here are some screenshots of Jenkins Installations on Centos -
+
 
 Ubuntu:
 
