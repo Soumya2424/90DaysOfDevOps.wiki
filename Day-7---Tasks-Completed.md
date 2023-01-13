@@ -30,8 +30,6 @@ here are some screeshots (centos) -
 here are some screeshots (ubuntu) -
 ![image](https://user-images.githubusercontent.com/110786889/212139690-37b7d71c-3c48-4046-976f-143d45ba68a5.png)
 
-* Write a small blog or article to install these tools using package managers on Ubuntu and CentOS
-
 For an Linux Operating more then one package managers can be present to install the required packages.
 For examples below I have mentioned package managers for Ubuntu and Centos. 
 
@@ -42,7 +40,7 @@ For Jenkins installation on centos I have followed this official documentations 
 While installation I received this error - No Presto metadata available for base Error downloading packages which got resolved after running this command - sudo yum clean all
 Here are some screenshots of Jenkins Installations on Centos -
 
-
+* Write a small blog or article to install these tools using package managers on Ubuntu and CentOS
 Ubuntu:
 
 1. apt (Advanced Package Tool): It is a package manager used to install, upgrade, remove, and configure software packages on Ubuntu systems.
@@ -60,7 +58,5 @@ CentOS:
 2. rpm (Red Hat Package Manager): It is a command-line package manager used to install, upgrade, and remove software packages on CentOS systems.
 
 3. dnf (Dandified Yum): It is a package manager used to manage packages on CentOS systems.
-
-
 
 4. yumex (Yum Extender): It is a graphical user interface used to manage packages on CentOS systems.
