@@ -40,7 +40,7 @@ For Jenkins installation on centos I have followed this official documentations 
 While installation I received this error - No Presto metadata available for base Error downloading packages which got resolved after running this command - sudo yum clean all
 Here are some screenshots of Jenkins Installations on Centos -
 
-* Write a small blog or article to install these tools using package managers on Ubuntu and CentOS
+### * Write a small blog or article to install these tools using package managers on Ubuntu and CentOS
 Ubuntu:
 
 1. apt (Advanced Package Tool): It is a package manager used to install, upgrade, remove, and configure software packages on Ubuntu systems.
