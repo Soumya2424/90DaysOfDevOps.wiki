@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/110786889/212489725-c6a879cf-0db9-4e0a-948c-810d8f658613.png)
 
-* What is Git and why is it important?
+### * What is Git and why is it important?
 
 Git is a version control system that allows developers to track and manage changes to their code. 
 
@@ -16,7 +16,7 @@ Git is important for several reasons:
 6. Overall, Git is a powerful tool that allows developers to effectively manage their code, collaborate with others, and maintain a high level of code quality.
 
 
-* What is difference Between Main Branch and Master Branch??
+### * What is difference Between Main Branch and Master Branch??
 
 In Git, the terms "main" and "master" are often used interchangeably to refer to the default branch of a repository. The default branch is typically the main branch of development for a project and is where most of the work is done.
 
