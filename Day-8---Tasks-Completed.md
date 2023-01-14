@@ -1,4 +1,5 @@
 # Day 8 Task: Basic Git & GitHub for DevOps Engineers.
+![image](https://user-images.githubusercontent.com/110786889/212488953-410af919-b573-4544-a20e-7f30883745df.png)
 
 ## Task:
 * Install Git on your computer (if it is not already installed). You can download it from the official website at https://git-scm.com/downloads - done
@@ -14,6 +15,8 @@ At first I cloned the remote repository on local machine and then committed some
 ![image](https://user-images.githubusercontent.com/110786889/212488528-3afc258c-f63f-4b1a-891d-2a1ab4f5f419.png)
 
 ![image](https://user-images.githubusercontent.com/110786889/212488602-4a77d6f6-f364-4cc0-bc6d-8fc9d69b7a41.png)
+
+"Thank you for reading, I hope you found this information helpful. 
 
 ![image](https://user-images.githubusercontent.com/110786889/212488615-c8b83539-e4cb-4428-96b5-31d09f2d2070.png)
 
