@@ -24,8 +24,16 @@ In recent years, there has been a push to rename the default branch from "master
 
 The main difference between the main and master branch is the naming convention. The main branch is the new naming convention that is considered more inclusive, while the master branch is the traditional naming convention.
 
-* Can you explain the difference between Git and GitHub?
+### * Can you explain the difference between Git and GitHub?
+
+Git is a version control system that allows developers to track and manage changes to their code, while GitHub is a web-based hosting service for Git repositories that provides additional features for collaboration and project management.
+
 * How do you create a new repository on GitHub?
+go to your github profile >> Repositories >> new
+
+![image](https://user-images.githubusercontent.com/110786889/212494092-c739fff6-a364-4a25-a70e-74c563a3ab12.png)
+
+
 * What is difference between local & remote repository? How to connect local to remote?
 
 ## Tasks
