@@ -28,13 +28,20 @@ The main difference between the main and master branch is the naming convention.
 
 Git is a version control system that allows developers to track and manage changes to their code, while GitHub is a web-based hosting service for Git repositories that provides additional features for collaboration and project management.
 
-* How do you create a new repository on GitHub?
+### * How do you create a new repository on GitHub?
+
 go to your github profile >> Repositories >> new
 
 ![image](https://user-images.githubusercontent.com/110786889/212494092-c739fff6-a364-4a25-a70e-74c563a3ab12.png)
 
 
-* What is difference between local & remote repository? How to connect local to remote?
+### * What is difference between local & remote repository? How to connect local to remote?
+
+A local repository is a copy of a project that resides on a developer's local machine. It allows developers to work on the code, track changes, and create new versions of the code without an internet connection.
+
+A remote repository, on the other hand, is a copy of a project that is stored on a server and can be accessed by multiple developers over the internet. It allows developers to collaborate on the code and share changes with each other.
+To connect a local repository to a remote repository, if the repository is already existing on a remote machine, and you do not have anything locally, you do git clone instead.
+* git clone [ssh clone link of remote git repository]
 
 ## Tasks
 
