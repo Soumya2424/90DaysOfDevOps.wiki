@@ -2,10 +2,20 @@
 
 ![image](https://user-images.githubusercontent.com/110786889/212489725-c6a879cf-0db9-4e0a-948c-810d8f658613.png)
 
-
-Find the answers by your understandings(Shouldn't be copied by internet & used hand-made diagrams) of below quistions and Write blog on it.
-
 * What is Git and why is it important?
+
+Git is a version control system that allows developers to track and manage changes to their code. 
+
+Git is important for several reasons:
+
+1. It allows multiple developers to work on the same codebase at the same time without conflicts.
+2. It enables developers to easily switch between different versions of their code, allowing them to experiment and make changes without fear of breaking something.
+3. It makes it easy to collaborate with other developers by allowing them to easily share and merge code changes.
+4. It provides a complete history of all changes made to the codebase, making it easy to review and revert changes if necessary.
+5. It is widely used and supported in the industry, so it is a valuable skill for developers to have.
+6. Overall, Git is a powerful tool that allows developers to effectively manage their code, collaborate with others, and maintain a high level of code quality.
+
+
 * What is difference Between Main Branch and Master Branch??
 * Can you explain the difference between Git and GitHub?
 * How do you create a new repository on GitHub?
