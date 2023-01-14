@@ -26,6 +26,9 @@ The main difference between the main and master branch is the naming convention.
 
 ### * Can you explain the difference between Git and GitHub?
 
+![image](https://user-images.githubusercontent.com/110786889/212494816-d9645430-8a86-4c5b-91eb-bad14c5b62e7.png)
+
+
 Git is a version control system that allows developers to track and manage changes to their code, while GitHub is a web-based hosting service for Git repositories that provides additional features for collaboration and project management.
 
 ### * How do you create a new repository on GitHub?
