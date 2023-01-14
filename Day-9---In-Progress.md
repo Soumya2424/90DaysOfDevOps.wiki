@@ -17,6 +17,13 @@ Git is important for several reasons:
 
 
 * What is difference Between Main Branch and Master Branch??
+
+In Git, the terms "main" and "master" are often used interchangeably to refer to the default branch of a repository. The default branch is typically the main branch of development for a project and is where most of the work is done.
+
+In recent years, there has been a push to rename the default branch from "master" to "main" in an effort to distance the terminology from historical connotations of slavery and to create a more inclusive environment.
+
+The main difference between the main and master branch is the naming convention. The main branch is the new naming convention that is considered more inclusive, while the master branch is the traditional naming convention.
+
 * Can you explain the difference between Git and GitHub?
 * How do you create a new repository on GitHub?
 * What is difference between local & remote repository? How to connect local to remote?
