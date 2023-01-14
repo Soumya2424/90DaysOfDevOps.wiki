@@ -17,10 +17,14 @@ Find the answers by your understandings(Shouldn't be copied by internet & used h
 
 Set your user name and email address, which will be associated with your commits.
 ![image](https://user-images.githubusercontent.com/110786889/212493388-1d091220-82ba-4827-9e17-69db823b5740.png)
+![image](https://user-images.githubusercontent.com/110786889/212493444-8cb560c1-9ba5-4e5b-8a07-3c7d7ddaa335.png)
 
 ### task-2:
 
 Create a repository named "Devops" on GitHub - have created a repository name Test and Learn https://github.com/Soumya2424/Test-and-Learn
-Connect your local repository to the repository on GitHub. - done
-Create a new file in Devops/Git/Day-02.txt & add some content to it - done
-Push your local commits to the repository on GitHub - done
+Connect your local repository to the repository on GitHub. - 
+
+![image](https://user-images.githubusercontent.com/110786889/212493553-512d8ce2-f386-44bd-acdf-bd4477b6696b.png)
+
+Create a new file in Devops/Git/Day-02.txt & add some content to it - done (refer above screenshot)
+Push your local commits to the repository on GitHub - done (refer above screenshot)
