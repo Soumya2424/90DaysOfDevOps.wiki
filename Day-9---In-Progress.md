@@ -29,4 +29,6 @@ Set your user name and email address, which will be associated with your commits
 * Create a new file in Devops/Git/Day-02.txt & add some content to it - done (refer above screenshot)
 * Push your local commits to the repository on GitHub - done (refer above screenshot)
 
-"Thank you for reading, I hope you found this information helpful.
+
+
+Thank you for reading, I hope you found this information helpful.
