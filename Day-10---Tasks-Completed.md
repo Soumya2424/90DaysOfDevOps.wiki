@@ -50,7 +50,8 @@ as a practice try git rebase too, see what difference you get.
 
 * as a practice try git rebase too, see what difference you get.
 
-![image](https://user-images.githubusercontent.com/110786889/212736032-523199c7-2c00-4f07-869f-afe798ac12e1.png)
+![image](https://user-images.githubusercontent.com/110786889/212737703-b42aa399-6793-4964-8017-29f43081e05f.png)
+
 
 ![image](https://user-images.githubusercontent.com/110786889/212736093-7445d611-8ac0-4d4e-b404-2a3c7c253907.png)
 
