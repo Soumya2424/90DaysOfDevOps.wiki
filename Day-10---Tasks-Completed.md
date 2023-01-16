@@ -44,5 +44,15 @@ as a practice try git rebase too, see what difference you get.
 
 ![image](https://user-images.githubusercontent.com/110786889/212564220-b72a7711-b8a8-49ea-9745-dfa131813390.png)
 
+* add some changes to dev branch and merge that branch in master -
+
+![image](https://user-images.githubusercontent.com/110786889/212735721-ac1123e1-f9c5-4adf-aa76-a0c16aefe0b7.png)
+
+* as a practice try git rebase too, see what difference you get.
+
+![image](https://user-images.githubusercontent.com/110786889/212736032-523199c7-2c00-4f07-869f-afe798ac12e1.png)
+
+![image](https://user-images.githubusercontent.com/110786889/212736093-7445d611-8ac0-4d4e-b404-2a3c7c253907.png)
 
 
+Thank you for reading, I hope you found this information helpful.
