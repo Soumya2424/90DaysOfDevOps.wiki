@@ -1,4 +1,5 @@
 # Day 11 Task: Advance Git & GitHub for DevOps Engineers: Part-2
+![image](https://user-images.githubusercontent.com/110786889/212747344-f3ea56cb-1b05-4567-a52b-0b103c014c90.png)
 
 ## Task-01
 
@@ -17,7 +18,7 @@ Switch to a different branch, make some changes and commit them.
 Use git stash pop to bring the changes back and apply them on top of the new commits.
 
 ![image](https://user-images.githubusercontent.com/110786889/212747071-6688d360-f5c4-4982-a971-ad596c65da69.png)
-![Uploading image.png…]()
+![image](https://user-images.githubusercontent.com/110786889/212747344-f3ea56cb-1b05-4567-a52b-0b103c014c90.png)
 
 
 Task-02
