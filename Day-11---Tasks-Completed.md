@@ -18,7 +18,7 @@ Switch to a different branch, make some changes and commit them.
 Use git stash pop to bring the changes back and apply them on top of the new commits.
 
 ![image](https://user-images.githubusercontent.com/110786889/212747071-6688d360-f5c4-4982-a971-ad596c65da69.png)
-![image](https://user-images.githubusercontent.com/110786889/212747344-f3ea56cb-1b05-4567-a52b-0b103c014c90.png)
 
+![image](https://user-images.githubusercontent.com/110786889/212747546-526f8992-37fd-4faf-8f2a-e0baa64873dc.png)
 
 Task-02
