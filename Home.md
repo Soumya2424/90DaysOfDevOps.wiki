@@ -16,6 +16,12 @@
 
 * Day 6 Task: File Permissions and Access Control Lists [Task - 6](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-6---Tasks-Completed)
 
+* Day 7 Task: Understanding package manager and systemctl - [Task - 7](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-7---Tasks-Completed)
 
+* Day 8 Task: Basic Git & GitHub for DevOps Engineers. -[Task - 8]( https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-8---Tasks-Completed)
 
- 
+* Day 9 Task: Deep Dive in Git & GitHub for DevOps Engineers - [Task - 9](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-9---Tasks-Completed)
+
+*  Day 10 Task: Advance Git & GitHub for DevOps Engineers - [Task - 10](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-10---Tasks-Completed)
+
+* Day 11 Task: Advance Git & GitHub for DevOps Engineers: Part-2 - [Task - 11](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-11---Tasks-Completed)
