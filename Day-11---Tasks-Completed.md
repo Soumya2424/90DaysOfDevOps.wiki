@@ -22,7 +22,21 @@ Use git stash pop to bring the changes back and apply them on top of the new com
 ![image](https://user-images.githubusercontent.com/110786889/212747546-526f8992-37fd-4faf-8f2a-e0baa64873dc.png)
 
 Task-02
+* In version01.txt of development branch add below lines after “This is the bug fix in development branch” that you added in Day10 and reverted to this commit.
 
+* Line2>> After bug fixing, this is the new feature with minor alteration”
+
+* Commit this with message “ Added feature2.1 in development branch”
+
+* Line3>> This is the advancement of previous feature
+
+* Commit this with message “ Added feature2.2 in development branch”
+
+* Line4>> Feature 2 is completed and ready for release
+
+* Commit this with message “ Feature2 completed”
+
+All these commits messages should be reflected in Production branch too which will come out from Master branch (Hint: try rebase).
 ![image](https://user-images.githubusercontent.com/110786889/212932228-170ce72e-408c-4194-9508-768bcb3d8b82.png)
 ![image](https://user-images.githubusercontent.com/110786889/212932396-74fdbf56-6d5f-4060-b551-a287119b9808.png)
 
