@@ -64,6 +64,24 @@ Creates a new commit that undoes the changes made in a specific commit. This can
 * ps - Shows the processes running on your system.
 * kill - Ends a running process.
 * reboot - Restarts the system.
+* tar - Archiving and extracting files.
+* gzip and gunzip - Compressing and decompressing files.
+* find - Advanced file search and manipulation.
+* awk and sed - Text processing and manipulation.
+* grep - Advanced search in files and text streams.
+* sort and uniq - Sorting and unique data manipulation.
+* cut and paste - Text and columns manipulation.
+* tr - Translation of characters.
+* ssh - Secure remote connection.
+* scp - Secure file copying over a network.
+* rsync - Synchronizing files and directories over a network.
+* netstat - Showing network connections and statistics.
+* iptables - Firewall management.
+* crontab - Scheduling tasks to run automatically.
+* df and du - Showing disk usage.
+* free - Showing memory usage.
+* top, htop, and glances - Advanced system monitoring.
+* lsof - Listing open files and network connections.
 
 
 Thank you for reading, I hope you found this information helpful.
