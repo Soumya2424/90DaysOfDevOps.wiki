@@ -22,3 +22,7 @@ Use git stash pop to bring the changes back and apply them on top of the new com
 ![image](https://user-images.githubusercontent.com/110786889/212747546-526f8992-37fd-4faf-8f2a-e0baa64873dc.png)
 
 Task-02
+
+![image](https://user-images.githubusercontent.com/110786889/212932228-170ce72e-408c-4194-9508-768bcb3d8b82.png)
+![image](https://user-images.githubusercontent.com/110786889/212932396-74fdbf56-6d5f-4060-b551-a287119b9808.png)
+
