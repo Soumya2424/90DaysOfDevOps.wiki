@@ -45,4 +45,7 @@ Creates a new commit that undoes the changes made in a specific commit. This can
 
 
 
+Thank you for reading, I hope you found this information helpful.
+
+
 
