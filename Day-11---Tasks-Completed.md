@@ -40,3 +40,14 @@ All these commits messages should be reflected in Production branch too which wi
 ![image](https://user-images.githubusercontent.com/110786889/212932228-170ce72e-408c-4194-9508-768bcb3d8b82.png)
 ![image](https://user-images.githubusercontent.com/110786889/212932396-74fdbf56-6d5f-4060-b551-a287119b9808.png)
 
+## Task-03
+* In Production branch Cherry pick Commit “Added feature2.2 in development branch” and added below lines in it:
+* Line to be added after Line3>> This is the advancement of previous feature
+* Line4>>Added few more changes to make it more optimized.
+* Commit: Optimized the feature
+
+![image](https://user-images.githubusercontent.com/110786889/212935808-44336e1f-c745-44b8-9d4c-a6081426e5ec.png)
+
+![image](https://user-images.githubusercontent.com/110786889/212936020-99d176cf-6d52-44de-9d44-c178c1789bda.png)
+
+Thank you for reading, I hope you found this information helpful.
