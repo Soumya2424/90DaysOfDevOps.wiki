@@ -42,7 +42,28 @@ Allows you to undo commits and move the branch pointer to a previous commit. Thi
 * git revert <commit>: Create a new commit that undoes the changes made in a specific commit
 Creates a new commit that undoes the changes made in a specific commit. This can be useful for undoing changes that were accidentally committed or pushed to a remote repository.
 
+## Linux Commands -
 
+* ls - Lists all files and directories in the current directory.
+* cd - Changes the current directory.
+* pwd - Shows the current directory path.
+* mkdir - Creates a new directory.
+* touch - Creates a new file.
+* cp - Copies a file or directory.
+* mv - Moves a file or directory.
+* rm - Removes a file or directory.
+* cat - Shows the contents of a file.
+* less - Shows the contents of a file one page at a time.
+* grep - Searches for a specific text pattern in a file or a group of files.
+* find - Searches for files and directories in a specified location.
+* chmod - Changes the permissions of a file or directory.
+* chown - Changes the ownership of a file or directory.
+* su - Allows you to switch to a different user account.
+* sudo - Allows you to execute a command as the root user.
+* top - Shows the processes running on your system and their resource usage.
+* ps - Shows the processes running on your system.
+* kill - Ends a running process.
+* reboot - Restarts the system.
 
 
 Thank you for reading, I hope you found this information helpful.
