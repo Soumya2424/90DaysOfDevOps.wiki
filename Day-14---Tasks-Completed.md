@@ -27,3 +27,10 @@ fav_tools =
 }
 
 ![image](https://user-images.githubusercontent.com/110786889/213934476-09f681f1-51f6-4cea-8ac0-068faf432551.png)
+
+* Write a program to add Digital Ocean to the list of cloud_providers and sort the list in alphabetical order.
+
+![image](https://user-images.githubusercontent.com/110786889/213935473-29ad4862-c682-4be0-9cab-a3440f404718.png)
+
+
+Thank you for reading, I hope you found this information helpful.
