@@ -10,7 +10,13 @@ As you have already installed docker in previous days tasks, now is the time to 
 
 * * Use the docker run command to start a new container and interact with it through the command line. [Hint: docker run hello-world]
 
+![image](https://user-images.githubusercontent.com/110786889/214642983-7e3acc2f-3b55-44ef-83e3-4cbb9059c57c.png)
+
+![image](https://user-images.githubusercontent.com/110786889/214643211-9ff00877-9704-438f-b00b-1a77f00fbe11.png)
+![image](https://user-images.githubusercontent.com/110786889/214643422-ccac8dab-0f36-4ca8-891d-20c603088bc7.png)
+
 * * Use the docker inspect command to view detailed information about a container or image.
+![image](https://user-images.githubusercontent.com/110786889/214643678-f221b631-9978-4d40-9b4a-486e380c7d4c.png)
 
 * * Use the docker port command to list the port mappings for a container.
 
