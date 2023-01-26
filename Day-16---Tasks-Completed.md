@@ -30,5 +30,10 @@ As you have already installed docker in previous days tasks, now is the time to 
 * * Use the docker save command to save an image to a tar archive.
 
 * * Use the docker load command to load an image from a tar archive.
+Load an image or repository from a tar archive (even if compressed with gzip, bzip2, or xz) from a file or STDIN. It restores both images and tags.
 
-* * These tasks involve simple operations that can be used to manage images and containers.
+These tasks involve simple operations that can be used to manage images and containers.
+![image](https://user-images.githubusercontent.com/110786889/214921283-4cbdd544-9828-496a-b632-ff4b4d6e0a23.png)
+
+
+Thanks for reading!
