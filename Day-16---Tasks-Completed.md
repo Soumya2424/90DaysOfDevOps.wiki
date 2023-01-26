@@ -19,6 +19,7 @@ As you have already installed docker in previous days tasks, now is the time to 
 ![image](https://user-images.githubusercontent.com/110786889/214643678-f221b631-9978-4d40-9b4a-486e380c7d4c.png)
 
 * * Use the docker port command to list the port mappings for a container.
+![image](https://user-images.githubusercontent.com/110786889/214893844-472d8c3a-a052-4829-b7ff-3ccecbf3962a.png)
 
 * * Use the docker stats command to view resource usage statistics for one or more containers.
 
