@@ -18,12 +18,16 @@ For more about Dockerfile visit [here](https://rushikesh-mashidkar.hashnode.dev/
 ### task:
 
 * Create a Dockerfile for a simple web application (e.g. a Node.js or Python app)
+![image](https://user-images.githubusercontent.com/110786889/215585592-ded98b16-58f6-4ac3-aa30-4ce57944fbf5.png)
 
 * Build the image using the Dockerfile and run the container
+![image](https://user-images.githubusercontent.com/110786889/215585478-98c5ca67-d632-42a2-a7cd-961dcf0c013f.png)
 
 * Verify that the application is working as expected by accessing it in a web browser
+![image](https://user-images.githubusercontent.com/110786889/215584141-76dd5501-5b17-4872-b1c3-fb02f5641a6a.png)
 
 * Push the image to a public or private repository (e.g. Docker Hub )
+
 
 For Refference Project visit [here](https://youtu.be/Tevxhn6Odc8)
 
