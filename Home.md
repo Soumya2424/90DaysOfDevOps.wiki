@@ -29,3 +29,9 @@ Authour : [Soumya Sharma](https://github.com/Soumya2424)
 * Day 11 Task: Advance Git & GitHub for DevOps Engineers: Part-2 - [Task - 11](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-11---Tasks-Completed)
 
 * Day 12 Task: Git Commands Cheat-Sheet - [Task - 12](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-12---Tasks-Completed) 
+
+* Day 13 Task: Basics of Python - [Task - 13](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-13---Tasks-Completed)
+
+* Day 14 Task: Python Data Types and Data Structures - [Task - 14](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-14---Tasks-Completed)
+
+* Day 15 Task: Python Libraries for DevOps - [Task - 15](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-15---Task-In-progress)
