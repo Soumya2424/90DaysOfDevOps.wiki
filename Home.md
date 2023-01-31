@@ -35,3 +35,9 @@ Authour : [Soumya Sharma](https://github.com/Soumya2424)
 * Day 14 Task: Python Data Types and Data Structures - [Task - 14](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-14---Tasks-Completed)
 
 * Day 15 Task: Python Libraries for DevOps - [Task - 15](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-15---Task-In-progress)
+
+* Day 16 Task: Docker for DevOps Engineers -[Task - 16](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-16---Tasks-Completed)
+
+* Day 17 Task: Docker Project for DevOps Engineers - [Task - 17](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-17---Tasks-Completed)
+
+* 
