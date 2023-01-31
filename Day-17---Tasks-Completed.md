@@ -29,7 +29,8 @@ For more about Dockerfile visit [here](https://rushikesh-mashidkar.hashnode.dev/
 * Push the image to a public or private repository (e.g. Docker Hub )
 ![image](https://user-images.githubusercontent.com/110786889/215841224-9bba0532-dded-4886-a877-f4ff10c23753.png)
 
-![image](https://user-images.githubusercontent.com/110786889/215841485-ca4371f4-fe1a-40dd-aa03-aa70ac05c57c.png)
+![image](https://user-images.githubusercontent.com/110786889/215844060-560ea664-38b1-4995-97e9-d31dbc4c5dbd.png)
+
 
 For Reference Project visit [here](https://youtu.be/Tevxhn6Odc8)
 
