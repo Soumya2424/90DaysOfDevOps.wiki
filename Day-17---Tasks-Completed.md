@@ -27,8 +27,12 @@ For more about Dockerfile visit [here](https://rushikesh-mashidkar.hashnode.dev/
 ![image](https://user-images.githubusercontent.com/110786889/215584141-76dd5501-5b17-4872-b1c3-fb02f5641a6a.png)
 
 * Push the image to a public or private repository (e.g. Docker Hub )
+![image](https://user-images.githubusercontent.com/110786889/215841224-9bba0532-dded-4886-a877-f4ff10c23753.png)
 
+![image](https://user-images.githubusercontent.com/110786889/215841485-ca4371f4-fe1a-40dd-aa03-aa70ac05c57c.png)
 
-For Refference Project visit [here](https://youtu.be/Tevxhn6Odc8)
+For Reference Project visit [here](https://youtu.be/Tevxhn6Odc8)
 
 If you want to dive further, Watch [bootcamp](https://youtube.com/playlist?list=PLlfy9GnSVerRqYJgVYO0UiExj5byjrW8u)
+
+Thanks for reading!
