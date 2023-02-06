@@ -20,6 +20,8 @@ Learn how to use the docker-compose.yml file, to set up the environment, configu
 
 here is the repository of above project - https://github.com/Soumya2424/Test-and-Learn/tree/master/docker_compose_project1
 
+reference blog - [Link](https://docs.docker.com/compose/gettingstarted/)
+
 [Sample docker-compose.yaml file](https://github.com/LondheShubham153/90DaysOfDevOps/blob/master/2023/day18/docker-compose.yaml)
 
 ## Task-2
