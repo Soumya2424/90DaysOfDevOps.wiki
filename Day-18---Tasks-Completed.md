@@ -13,6 +13,11 @@ YAML files use a .yml or .yaml extension.
 Read more about it [here](https://www.redhat.com/en/topics/automation/what-is-yaml)
 ## Task-1
 Learn how to use the docker-compose.yml file, to set up the environment, configure the services and links between different containers, and also to use environment variables in the docker-compose.yml file.
+![image](https://user-images.githubusercontent.com/110786889/217067381-ab287850-ede4-4f9a-ae85-c32ad943a253.png)
+![image](https://user-images.githubusercontent.com/110786889/217067616-0aea3815-dc57-4d61-96db-0cfdac956b3b.png)
+![image](https://user-images.githubusercontent.com/110786889/217067722-c3221f48-20ec-4112-851f-1611176c9620.png)
+![image](https://user-images.githubusercontent.com/110786889/217067892-52b39d93-643e-42b8-92ce-0df780f2fd32.png)
+
 
 [Sample docker-compose.yaml file](https://github.com/LondheShubham153/90DaysOfDevOps/blob/master/2023/day18/docker-compose.yaml)
 
