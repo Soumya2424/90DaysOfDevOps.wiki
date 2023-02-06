@@ -28,7 +28,8 @@ Learn how to use the docker-compose.yml file, to set up the environment, configu
 * Inspect the container's running processes and exposed ports using the docker inspect command.
 
 * Use the docker logs command to view the container's log output.
-![image](https://user-images.githubusercontent.com/110786889/217061609-56cfded0-5738-42ce-ab8b-7e219e900621.png
+![image](https://user-images.githubusercontent.com/110786889/217062436-33c1fce4-7bb7-42eb-a718-c3b30d86331d.png)
+
 
 
 * Use the docker stop and docker start commands to stop and start the container.
