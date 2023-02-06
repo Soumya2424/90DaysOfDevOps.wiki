@@ -17,8 +17,23 @@ Learn how to use the docker-compose.yml file, to set up the environment, configu
 [Sample docker-compose.yaml file](https://github.com/LondheShubham153/90DaysOfDevOps/blob/master/2023/day18/docker-compose.yaml)
 
 ## Task-2
-Pull a pre-existing Docker image from a public repository (e.g. Docker Hub) and run it on your local machine. Run the container as a non-root user (Hint- Use usermod  command to give user permission to docker). Make sure you reboot instance after giving permission to user.
-Inspect the container's running processes and exposed ports using the docker inspect command.
-Use the docker logs command to view the container's log output.
-Use the docker stop and docker start commands to stop and start the container.
-Use the docker rm command to remove the container when you're done.
+* Pull a pre-existing Docker image from a public repository (e.g. Docker Hub) and run it on your local machine.
+![image](https://user-images.githubusercontent.com/110786889/217057387-417460e4-9b6d-4140-acfa-ac776e6d72e7.png)
+![image](https://user-images.githubusercontent.com/110786889/217057501-47bd8692-6f68-477c-942c-8b10669035a8.png)
+![image](https://user-images.githubusercontent.com/110786889/217057618-4629cf76-cc73-4b90-8c7a-f138788853b7.png)
+
+* Run the container as a non-root user (Hint- Use usermod  command to give user permission to docker). Make sure you reboot instance after giving permission to user.
+![image](https://user-images.githubusercontent.com/110786889/217057980-2503e04c-ead5-4f31-a780-ec078ed793d3.png)
+
+* Inspect the container's running processes and exposed ports using the docker inspect command.
+
+* Use the docker logs command to view the container's log output.
+![image](https://user-images.githubusercontent.com/110786889/217061609-56cfded0-5738-42ce-ab8b-7e219e900621.png
+
+
+* Use the docker stop and docker start commands to stop and start the container.
+![image](https://user-images.githubusercontent.com/110786889/217062049-67607007-4d47-4ce2-97e3-dba6ac2b8501.png)
+
+
+* Use the docker rm command to remove the container when you're done.
+![image](https://user-images.githubusercontent.com/110786889/217058562-b8e5e676-59d9-4c79-bde3-41453f06e218.png)
