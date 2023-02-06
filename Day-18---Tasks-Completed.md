@@ -18,6 +18,7 @@ Learn how to use the docker-compose.yml file, to set up the environment, configu
 ![image](https://user-images.githubusercontent.com/110786889/217067722-c3221f48-20ec-4112-851f-1611176c9620.png)
 ![image](https://user-images.githubusercontent.com/110786889/217067892-52b39d93-643e-42b8-92ce-0df780f2fd32.png)
 
+here is the repository of above project - https://github.com/Soumya2424/Test-and-Learn/tree/master/docker_compose_project1
 
 [Sample docker-compose.yaml file](https://github.com/LondheShubham153/90DaysOfDevOps/blob/master/2023/day18/docker-compose.yaml)
 
@@ -43,3 +44,5 @@ Learn how to use the docker-compose.yml file, to set up the environment, configu
 
 * Use the docker rm command to remove the container when you're done.
 ![image](https://user-images.githubusercontent.com/110786889/217058562-b8e5e676-59d9-4c79-bde3-41453f06e218.png)
+
+Thanks for reading!
