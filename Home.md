@@ -40,4 +40,4 @@ Authour : [Soumya Sharma](https://github.com/Soumya2424)
 
 * Day 17 Task: Docker Project for DevOps Engineers - [Task - 17](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-17---Tasks-Completed)
 
-* 
+* Day 18 Task: Docker for DevOps Engineers - [Task - 18](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-18---Tasks-Completed)
