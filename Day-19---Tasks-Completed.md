@@ -32,3 +32,9 @@ Use the docker-compose down command to stop and remove all containers, networks,
 Reference blog - [docker_compose](https://www.freecodecamp.org/news/run-multiple-containers-with-docker-compose/)
 
 Here is the repository for this project -[docker compose project](https://github.com/Soumya2424/Test-and-Learn/tree/master/super-app)
+
+# Task-2
+Learn how to use Docker Volumes and Named Volumes to share files and directories between multiple containers.
+Create two or more containers that read and write data to the same volume using the docker run --mount command.
+Verify that the data is the same in all containers by using the docker exec command to run commands inside each container.
+Use the docker volume ls command to list all volumes and docker volume rm command to remove the volume when you're done.
