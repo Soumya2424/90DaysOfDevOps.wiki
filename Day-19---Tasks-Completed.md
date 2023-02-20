@@ -8,4 +8,4 @@
 
 Reference blog - [docker_compose](https://www.freecodecamp.org/news/run-multiple-containers-with-docker-compose/)
 
-Here is the repository for this project - https://github.com/Soumya2424/Test-and-Learn/tree/master[docker compose second project](https://github.com/Soumya2424/Test-and-Learn/tree/master)
+Here is the repository for this project -[docker compose project](https://github.com/Soumya2424/Test-and-Learn/tree/master/super-app)
