@@ -1,13 +1,26 @@
 # Day 19 Task: Docker for DevOps Engineers
 
+## Task-1
 
 
+hints:
+
+
+
+
+Use the docker-compose down command to stop and remove all containers, networks, and volumes associated with the application
+
+* Create a multi-container docker-compose file which will bring UP and bring DOWN containers in a single shot ( Example - Create application and database container )
+* Use the docker-compose up command with the -d flag to start a multi-container application in detached mode.
 ![image](https://user-images.githubusercontent.com/110786889/220163994-00014575-6447-42e1-9601-94eb4b95192c.png)
 
+* Use the docker-compose scale command to increase or decrease the number of [replicas](https://stackoverflow.com/questions/63408708/how-to-scale-from-within-docker-compose-file) for a specific service. You can also add replicas in deployment file for auto-scaling.
 ![image](https://user-images.githubusercontent.com/110786889/220165213-68a412b4-8fe0-48f9-9067-87a6eeb4ee67.png)
 
+* Use the docker-compose ps command to view the status of all containers, and docker-compose logs to view the logs of a specific service.
 ![image](https://user-images.githubusercontent.com/110786889/220177077-67f8971a-44a4-436b-b5e8-d597d0da97a6.png)
 
+* Use the docker-compose ps command to view the status of all containers, and docker-compose logs to view the logs of a specific service.
 ![image](https://user-images.githubusercontent.com/110786889/220177193-4d5893f0-efc3-4d98-a303-95ae8d6d7b26.png)
 
 ![image](https://user-images.githubusercontent.com/110786889/220177376-f3b10ef9-b261-4c67-be86-3f7bae1f0f3c.png)
