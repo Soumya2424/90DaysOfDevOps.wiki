@@ -16,6 +16,8 @@ Use the docker-compose down command to stop and remove all containers, networks,
 ![image](https://user-images.githubusercontent.com/110786889/220165213-68a412b4-8fe0-48f9-9067-87a6eeb4ee67.png)
 
 * Use the docker-compose scale command to increase or decrease the number of [replicas](https://stackoverflow.com/questions/63408708/how-to-scale-from-within-docker-compose-file) for a specific service. You can also add replicas in deployment file for auto-scaling.
+![image](https://user-images.githubusercontent.com/110786889/220178253-2ff6aa2a-9b16-418d-8acc-ea59a7115140.png)
+
 ![image](https://user-images.githubusercontent.com/110786889/220177077-67f8971a-44a4-436b-b5e8-d597d0da97a6.png)
 
 * Use the docker-compose ps command to view the status of all containers, and docker-compose logs to view the logs of a specific service.
@@ -24,6 +26,8 @@ Use the docker-compose down command to stop and remove all containers, networks,
 
 ![image](https://user-images.githubusercontent.com/110786889/220177376-f3b10ef9-b261-4c67-be86-3f7bae1f0f3c.png)
 
+* Use the docker-compose down command to stop and remove all containers, networks, and volumes associated with the application
+![image](https://user-images.githubusercontent.com/110786889/220178623-82813ea6-4294-4d08-b38e-a85a0d4e920a.png)
 
 Reference blog - [docker_compose](https://www.freecodecamp.org/news/run-multiple-containers-with-docker-compose/)
 
