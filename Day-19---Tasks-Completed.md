@@ -19,10 +19,9 @@ Use the docker-compose down command to stop and remove all containers, networks,
 
 * Use the docker-compose ps command to view the status of all containers, and docker-compose logs to view the logs of a specific service.
 ![image](https://user-images.githubusercontent.com/110786889/220177077-67f8971a-44a4-436b-b5e8-d597d0da97a6.png)
-
-* Use the docker-compose ps command to view the status of all containers, and docker-compose logs to view the logs of a specific service.
 ![image](https://user-images.githubusercontent.com/110786889/220177193-4d5893f0-efc3-4d98-a303-95ae8d6d7b26.png)
 
+* Use the docker-compose ps command to view the status of all containers, and docker-compose logs to view the logs of a specific service.
 ![image](https://user-images.githubusercontent.com/110786889/220177376-f3b10ef9-b261-4c67-be86-3f7bae1f0f3c.png)
 
 
