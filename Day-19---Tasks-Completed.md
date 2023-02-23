@@ -1,6 +1,7 @@
 # Day 19 Task: Docker for DevOps Engineers
 
-![image](https://user-images.githubusercontent.com/110786889/221044792-828fafd2-4a5a-4d60-8e10-1e31677d8517.png)
+![image](https://user-images.githubusercontent.com/110786889/221044906-7f087b26-4850-4fce-ab33-e9f8a7428885.png)
+
 
 ## Task-1
 
