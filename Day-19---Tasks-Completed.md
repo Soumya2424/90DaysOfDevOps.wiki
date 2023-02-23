@@ -37,26 +37,28 @@ Here is the repository for this project -[docker compose project](https://github
 Learn how to use Docker Volumes and Named Volumes to share files and directories between multiple containers.
 Create two or more containers that read and write data to the same volume using the docker run --mount command.
 
-Container 1 
+**Container 1 **
 
 ![image](https://user-images.githubusercontent.com/110786889/221036350-5f816381-da8a-4caf-80ba-b66777e87905.png)
+
 ![image](https://user-images.githubusercontent.com/110786889/221036239-ab618ffe-82c6-4c42-a7e0-27ba220e4690.png)
+
 ![image](https://user-images.githubusercontent.com/110786889/221036754-f310ab04-eace-43d4-83ec-0976e6f237db.png)
 
-volume creation -
+**volume creation -**
 ![image](https://user-images.githubusercontent.com/110786889/221037450-b554398f-cab7-4fe7-b52d-32e49c91be79.png)
 
 ![image](https://user-images.githubusercontent.com/110786889/221038339-9567f2cc-30ef-4c86-b268-61812b36348b.png)
 
-container 2 with mounting above created volume
+**container 2 with mounting above created volume**
 
 ![image](https://user-images.githubusercontent.com/110786889/221040084-b1511fdd-ac18-4d1b-9073-fbc7a7055692.png)
 
 ![image](https://user-images.githubusercontent.com/110786889/221040619-1499810c-864b-4de2-96b9-f4ebd7a937b8.png)
 
-stopping container 2 
+**stopping container 2 and starting container1 by mounting the same volume to verify that the data is the same in all containers **
 
-starting container1 by mounting the same volume to verify that the data is the same in all containers 
+![image](https://user-images.githubusercontent.com/110786889/221042049-d5f4cd0d-0e30-4de4-8035-01ab8e282d2d.png)
 
 ![image](https://user-images.githubusercontent.com/110786889/221041637-2791aa6e-5a0d-4b59-9fe5-006ce579e1b0.png)
 
