@@ -43,8 +43,24 @@ Container 1
 ![image](https://user-images.githubusercontent.com/110786889/221036239-ab618ffe-82c6-4c42-a7e0-27ba220e4690.png)
 ![image](https://user-images.githubusercontent.com/110786889/221036754-f310ab04-eace-43d4-83ec-0976e6f237db.png)
 
-container 2
-Verify that the data is the same in all containers by using the docker exec command to run commands inside each container.
-Use the docker volume ls command to list all volumes and docker volume rm command to remove the volume when you're done.
+volume creation -
+![image](https://user-images.githubusercontent.com/110786889/221037450-b554398f-cab7-4fe7-b52d-32e49c91be79.png)
 
+![image](https://user-images.githubusercontent.com/110786889/221038339-9567f2cc-30ef-4c86-b268-61812b36348b.png)
+
+container 2 with mounting above created volume
+
+![image](https://user-images.githubusercontent.com/110786889/221040084-b1511fdd-ac18-4d1b-9073-fbc7a7055692.png)
+
+![image](https://user-images.githubusercontent.com/110786889/221040619-1499810c-864b-4de2-96b9-f4ebd7a937b8.png)
+
+stopping container 2 
+
+starting container1 by mounting the same volume to verify that the data is the same in all containers 
+
+![image](https://user-images.githubusercontent.com/110786889/221041637-2791aa6e-5a0d-4b59-9fe5-006ce579e1b0.png)
+
+We can see the content in both containers are same.
+
+Thanks for reading!
 
