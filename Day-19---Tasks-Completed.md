@@ -36,5 +36,15 @@ Here is the repository for this project -[docker compose project](https://github
 # Task-2
 Learn how to use Docker Volumes and Named Volumes to share files and directories between multiple containers.
 Create two or more containers that read and write data to the same volume using the docker run --mount command.
+
+Container 1 
+
+![image](https://user-images.githubusercontent.com/110786889/221036350-5f816381-da8a-4caf-80ba-b66777e87905.png)
+![image](https://user-images.githubusercontent.com/110786889/221036239-ab618ffe-82c6-4c42-a7e0-27ba220e4690.png)
+![image](https://user-images.githubusercontent.com/110786889/221036754-f310ab04-eace-43d4-83ec-0976e6f237db.png)
+
+container 2
 Verify that the data is the same in all containers by using the docker exec command to run commands inside each container.
 Use the docker volume ls command to list all volumes and docker volume rm command to remove the volume when you're done.
+
+
