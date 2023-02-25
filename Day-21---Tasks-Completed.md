@@ -326,25 +326,25 @@ docker ps
 
 * Command to run the container under a specific name:
 
-docker run --name <container-name> <image-name
+_docker run --name <container-name> <image-name>_
 
 * Command to export a Docker container:
 
-docker export <container-name> > <path-to-save-file>.tar
+_docker export <container-name> > <path-to-save-file>.tar_
 
 * Command to import an already existing Docker image:
 
-docker import <path-to-docker-image> <image-name>
+_docker import <path-to-docker-image> <image-name>_
 
 * Commands to delete a container:
 
-docker stop <container-name>
+_docker stop <container-name>_
 
-docker rm <container-name>
+_docker rm <container-name>_
 
 * Command to remove all stopped containers, unused networks, build caches, and dangling images:
 
-docker system prune
+_docker system prune_
 
 Please note that the docker system prune command will delete all stopped containers, unused networks, build caches, and dangling images. Therefore, use 
 this command with caution and only if you are sure you want to delete all of these resources.
