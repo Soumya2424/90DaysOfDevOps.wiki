@@ -132,6 +132,71 @@ In summary, Docker consists of several components that work together to provide 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
+### 7. Explain the terminology: Docker Compose, Docker File, Docker Image, Docker Container?
+
+Here are explanations of the four main terms in Docker:
+
+Docker Compose:
+Docker Compose is a tool that allows you to define and run multi-container Docker applications. It uses a YAML file to define the containers, networks, and volumes that make up the application, and it can be used to start, stop, and manage the application.
+
+Docker File:
+A Dockerfile is a script that contains a set of instructions that are used to build a Docker image. The instructions in the Dockerfile specify the base image to use, the dependencies to install, the files to copy, and the commands to run.
+
+Docker Image:
+A Docker image is a lightweight, standalone, and executable package that contains everything needed to run an application. It includes the application code, the dependencies, the runtime, and the system libraries. Docker images are created from Dockerfiles using the docker build command, and they can be stored and shared using Docker Hub or other container registries.
+
+Docker Container:
+A Docker container is a lightweight, standalone, and executable instance of a Docker image. It is created from an image using the docker run command and can be started, stopped, and managed using Docker commands. A container includes the application code, the dependencies, and the runtime environment, but it is isolated from the host system and from other containers.
+
+In summary, Docker Compose is a tool for defining and running multi-container Docker applications, Dockerfile is a script used to build a Docker image, Docker image is a lightweight and portable package that contains everything needed to run an application, and Docker container is a lightweight and isolated instance of a Docker image that can be started, stopped, and managed using Docker commands.
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### 8. In what real scenarios have you used Docker?
+
+If there is a code that developer has tested and in his local computer and now this needs to be deployed on other environment, In this scenario all the dependencies of that project needs to be present on that environment with the same version otherwise the code will not work as expected or wont work at all. In this case Docker is the savior, containers can be created with all the dependencies without disturbing the new environment and that code canbe run here without any issues. As per the requirement volume, network ports can be defined on the Dockerfile.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------    
+### 9. Docker vs Hypervisor?
+Docker and hypervisors are both technologies used for virtualization, but they operate at different levels and have different use cases.
+
+A hypervisor is a software layer that enables virtualization at the hardware level, allowing multiple operating systems to run on a single physical machine. Each operating system runs in its own isolated virtual machine, with its own dedicated resources such as CPU, memory, and storage. Hypervisors provide strong isolation between the virtual machines, which makes them suitable for running multiple different operating systems and applications on the same physical hardware.
+
+On the other hand, Docker uses containerization to virtualize applications at the operating system level. Docker containers share the same host operating system kernel and use a layered file system to package the application and its dependencies into a single container image. Docker containers are more lightweight than virtual machines, and they can be started and stopped quickly with low overhead. They are also highly portable and can be easily moved between different hosts and environments.
+
+In summary, hypervisors are used for virtualizing entire operating systems and their associated resources, while Docker is used for containerizing applications and their dependencies. Hypervisors provide strong isolation between virtual machines, while Docker containers are more lightweight and portable. Both technologies have their own strengths and use cases, and the choice between them depends on the specific requirements of the application and the environment.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+### 10. What are the advantages and disadvantages of using docker?
+
+Advantages of using Docker:
+
+Portability: Docker allows applications to be packaged into portable and self-contained containers that can run on any machine with Docker installed, regardless of the underlying operating system or hardware.
+
+Consistency: Docker provides a consistent and reproducible environment for application development, testing, and deployment. This ensures that applications run the same way in development, testing, and production environments.
+
+Efficiency: Docker containers are lightweight and share the same host operating system kernel, which means they use fewer resources than virtual machines. This makes Docker more efficient than traditional virtualization technologies.
+
+Scalability: Docker can be used to scale applications quickly and easily by spinning up new containers as needed. Container orchestration platforms like Docker Swarm and Kubernetes can be used to manage and scale containerized applications.
+
+Flexibility: Docker can be used with a wide range of programming languages, frameworks, and tools. It also supports a wide range of deployment options, including on-premises, cloud, and hybrid cloud environments.
+
+Disadvantages of using Docker:
+
+Complexity: Docker can be complex to set up and manage, especially for organizations that are new to containerization. It also requires a good understanding of networking and security concepts.
+
+Security: Docker containers can be vulnerable to security threats if they are not configured properly. For example, if a container is running as the root user, it can potentially access the host operating system and other containers on the same host.
+
+Overhead: Docker containers can have a higher overhead compared to running applications directly on the host operating system, especially if multiple containers are running on the same host.
+
+Compatibility issues: Docker containers may have compatibility issues with some older applications or libraries that are not designed to run in a containerized environment. This can require additional effort to modify or update the application to work with Docker.
+
+Learning curve: Docker requires developers and operations teams to learn new tools and concepts, which can be a challenge for some organizations.
+
+Overall, Docker provides many benefits for application development, testing, and deployment, but it also requires careful planning, management, and security considerations to ensure that it is used effectively and efficiently.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 
