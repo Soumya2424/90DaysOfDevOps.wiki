@@ -326,21 +326,21 @@ docker ps
 
 * Command to run the container under a specific name:
 
-_docker run --name <container-name> <image-name>_
+_docker run --name 'container-name' 'image-name_'
 
 * Command to export a Docker container:
 
-_docker export <container-name> > <path-to-save-file>.tar_
+_docker export 'container-name'  'path-to-save-file>.tar'
 
 * Command to import an already existing Docker image:
 
-_docker import <path-to-docker-image> <image-name>_
+_docker import 'path-to-docker-image' 'image-name_'
 
 * Commands to delete a container:
 
-_docker stop <container-name>_
+_docker stop 'container-name'_
 
-_docker rm <container-name>_
+_docker rm 'container-name'_
 
 * Command to remove all stopped containers, unused networks, build caches, and dangling images:
 
