@@ -15,7 +15,7 @@ Engine:
 The container engine is the software that manages the creation, deployment, and orchestration of containers. The most widely used container engine is Docker, which provides a command-line interface and API for managing images and containers. The container engine interacts with the host operating system and hardware to create and manage the containerized environment. It is responsible for tasks such as image management, container lifecycle management, networking, and security.
 
 In summary, an image is a static snapshot of an application's environment, a container is a runtime instance of an image, and the engine is the software that manages the creation and management of containers.
-
+----------------------------------------------------------------------------------------------------------------------------------------------------
 ### 2. What is the Difference between the Docker command COPY vs ADD?
 Both the COPY and ADD commands in Docker are used to copy files and directories from the host system into the Docker image. However, there are a few differences between the two:
 
@@ -43,8 +43,9 @@ The ADD command can pose a security risk if you use it to copy files from untrus
 
 In summary, both the COPY and ADD commands can be used to copy files and directories into a Docker image, but COPY has a simpler syntax and better caching performance, while ADD has additional features such as TAR extraction and remote URL support. However, ADD can pose a security risk if used improperly.
 
+-------------------------------------------------------------------------------------------------------------------------------------------------
 
-###3. What is the Difference between the Docker command CMD vs RUN?
+### 3. What is the Difference between the Docker command CMD vs RUN?
 RUN:
 The RUN command is used to execute commands and run scripts during the build process of a Docker image. The commands specified in the RUN instruction are executed in a new layer on top of the current image, and the results of those commands are committed as a new layer on top of the previous one. This allows you to install packages, update the system, and configure the image during the build process. The RUN command is typically used to set up the environment inside the Docker image, such as installing dependencies or setting up configuration files.
 
@@ -53,7 +54,7 @@ The CMD command is used to specify the default command to be executed when a con
 
 In summary, the RUN command is used to execute commands during the build process to configure the image, while the CMD command is used to specify the default command to run when the container starts. The RUN command is executed during the build process and its results are committed to the Docker image, while the CMD command is executed when the container is started.
 
-
+----------------------------------------------------------------------------------------------------------------------------------------------
 
 
 
