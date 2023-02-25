@@ -319,4 +319,31 @@ Overall, Docker swarm provides a powerful and flexible platform for managing con
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
 
+* View running containers:
+
+docker ps
+
+* Command to run the container under a specific name:
+
+docker run --name <container-name> <image-name
+
+* Command to export a Docker container:
+
+docker export <container-name> > <path-to-save-file>.tar
+
+* Command to import an already existing Docker image:
+
+docker import <path-to-docker-image> <image-name>
+
+* Commands to delete a container:
+
+docker stop <container-name>
+
+docker rm <container-name>
+
+* Command to remove all stopped containers, unused networks, build caches, and dangling images:
+
+docker system prune
+
+Please note that the docker system prune command will delete all stopped containers, unused networks, build caches, and dangling images. Therefore, use this command with caution and only if you are sure you want to delete all of these resources.
 
