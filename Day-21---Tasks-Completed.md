@@ -243,10 +243,6 @@ In Docker, an entry point is the command or script that is executed when a conta
 The entry point is specified in the Dockerfile using the ENTRYPOINT instruction. This instruction takes the form of a command or a script that is executed when the container starts up. For example, the following Dockerfile sets the entry point to the python command:
 
 
-__**bash**__
-
-__**Copy code**__
-
 __**FROM python:3.8**__
 
 __**COPY . /app**__
