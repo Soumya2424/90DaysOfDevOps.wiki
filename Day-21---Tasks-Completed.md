@@ -15,6 +15,7 @@ Engine:
 The container engine is the software that manages the creation, deployment, and orchestration of containers. The most widely used container engine is Docker, which provides a command-line interface and API for managing images and containers. The container engine interacts with the host operating system and hardware to create and manage the containerized environment. It is responsible for tasks such as image management, container lifecycle management, networking, and security.
 
 In summary, an image is a static snapshot of an application's environment, a container is a runtime instance of an image, and the engine is the software that manages the creation and management of containers.
+
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 ### 2. What is the Difference between the Docker command COPY vs ADD?
 Both the COPY and ADD commands in Docker are used to copy files and directories from the host system into the Docker image. However, there are a few differences between the two:
