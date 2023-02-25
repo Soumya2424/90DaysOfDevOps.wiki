@@ -41,3 +41,9 @@ Authour : [Soumya Sharma](https://github.com/Soumya2424)
 * Day 17 Task: Docker Project for DevOps Engineers - [Task - 17](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-17---Tasks-Completed)
 
 * Day 18 Task: Docker for DevOps Engineers - [Task - 18](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-18---Tasks-Completed)
+
+* Day 19 Task: Docker for DevOps Engineers - [Task - 19](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-19---Tasks-Completed)
+
+* Day 20 Task: Docker Cheat Sheet - [Task - 20](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-20---Tasks-Completed)
+
+* Day 21 Task: Docker Important interview Questions - [Task - 21](https://github.com/Soumya2424/90DaysOfDevOps/wiki/Day-21---Tasks-Completed)
