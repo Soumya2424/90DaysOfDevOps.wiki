@@ -318,6 +318,7 @@ Docker swarm supports a declarative approach to deployment, which means you can 
 Overall, Docker swarm provides a powerful and flexible platform for managing containerized applications at scale. It simplifies the management and deployment of containerized applications across a cluster of hosts, and provides built-in support for load balancing, service discovery, and high availability.
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
+### 17. What are the docker commands for the following
 
 * View running containers:
 
@@ -346,4 +347,6 @@ docker rm <container-name>
 docker system prune
 
 Please note that the docker system prune command will delete all stopped containers, unused networks, build caches, and dangling images. Therefore, use this command with caution and only if you are sure you want to delete all of these resources.
+-------------------------------------------------------------------------------------------------------------------------------------------------------
 
+Thanks for reading!
