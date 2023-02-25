@@ -346,7 +346,9 @@ docker rm <container-name>
 
 docker system prune
 
-Please note that the docker system prune command will delete all stopped containers, unused networks, build caches, and dangling images. Therefore, use this command with caution and only if you are sure you want to delete all of these resources.
+Please note that the docker system prune command will delete all stopped containers, unused networks, build caches, and dangling images. Therefore, use 
+this command with caution and only if you are sure you want to delete all of these resources.
+
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Thanks for reading!
