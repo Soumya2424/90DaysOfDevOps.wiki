@@ -242,19 +242,22 @@ In Docker, an entry point is the command or script that is executed when a conta
 
 The entry point is specified in the Dockerfile using the ENTRYPOINT instruction. This instruction takes the form of a command or a script that is executed when the container starts up. For example, the following Dockerfile sets the entry point to the python command:
 
-**bash**
-**Copy code**
-**FROM python:3.8**
-**COPY . /app**
-**WORKDIR /app**
-**ENTRYPOINT ["python", "app.py"]**
+
+_**bash**_
+_**Copy code**_
+_**FROM python:3.8**_
+_**COPY . /app**_
+_**WORKDIR /app**_
+_**ENTRYPOINT ["python", "app.py"]**_
+
 
 In this example, the python command is the entry point, and it executes the app.py script when the container starts up. If the user runs the container without any additional commands, the app.py script will be executed by default.
 
 The entry point is useful for defining a default behavior for a container, but it can also be overridden by passing additional commands to the docker run command. For example, the following command overrides the entry point and executes a different command in the container:
 
 
-**docker run my-image /bin/bash**
+_**docker run my-image /bin/bash**_
+
 In this case, the entry point specified in the Dockerfile is ignored, and the container runs the /bin/bash command instead.
 
 In summary, the entry point is the default command or script that is executed when a container starts up from an image. It is specified in the Dockerfile using the ENTRYPOINT instruction, and it can be overridden at runtime by passing additional commands to the docker run command.
@@ -290,11 +293,13 @@ Docker volumes and bind mounts allow you to store data outside of the container'
 To use a Docker volume, you can create a new volume using the docker volume create command, or you can use an existing volume by specifying the volume name in the docker run command. For example, the following command creates a new volume and mounts it to the /data directory within the container:
 
 
-**docker run -v myvolume:/data myimage**
+_**docker run -v myvolume:/data myimage**_
+
 To use a bind mount, you can specify the host directory and the container directory in the docker run command. For example, the following command mounts the /mydata directory on the host system to the /data directory within the container:
 
 
-**docker run -v /mydata:/data myimage**
+_**docker run -v /mydata:/data myimage**_
+
 In summary, data on a Docker container will not be lost if it is stored in a Docker volume or a bind mount. If the data is stored within the container's filesystem, it will be lost when the container is stopped or deleted. Therefore, it is recommended to use Docker volumes or bind mounts for persistent storage.
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
