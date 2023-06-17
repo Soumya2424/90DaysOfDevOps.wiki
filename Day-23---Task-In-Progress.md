@@ -7,6 +7,13 @@ CD or Continuous Delivery is carried out after Continuous Integration to make su
 
 What Is a Build Job?
 A Jenkins build job contains the configuration for automating a specific task or step in the application building process. These tasks include gathering dependencies, compiling, archiving, or transforming code, and testing and deploying code in different environments.
+![image](https://github.com/Soumya2424/90DaysOfDevOps/assets/110786889/6a022625-d62d-4bfd-bb7c-d008e1fe08b5)
+![image](https://github.com/Soumya2424/90DaysOfDevOps/assets/110786889/3849a998-118f-4cf7-a67b-cdce53880269)
+
+Make Sure adding Jenkins user as admin otherwise we get permission error.
+
+Also add the Git public key on git and Jenkins integration - [Link](https://medium.com/appgambit/ssh-authentication-between-github-and-jenkins-d873dd138db0#:~:text=Once%20logged%20in%20to%20GitHub,allow%20write%20access'%20as%20well.)
+
 
 Jenkins supports several types of build jobs, such as freestyle projects, pipelines, multi-configuration projects, folders, multibranch pipelines, and organization folders.
 
