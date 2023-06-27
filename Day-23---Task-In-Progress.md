@@ -46,5 +46,8 @@ Set up a cleanup step in the Jenkins project to run "docker-compose down" comman
 
 ![image](https://github.com/Soumya2424/90DaysOfDevOps/assets/110786889/df16084b-4db3-4ced-b1ad-5026327366c8)
 ![image](https://github.com/Soumya2424/90DaysOfDevOps/assets/110786889/a6bfb64f-155f-42d9-8a93-ca62b68851fb)
+
+![image](https://github.com/Soumya2424/90DaysOfDevOps/assets/110786889/ae1732eb-d060-4b84-8bce-b4de972d6402)
+
 ![image](https://github.com/Soumya2424/90DaysOfDevOps/assets/110786889/8d118c90-a384-47e1-89ed-c6ab82adba27)
 
